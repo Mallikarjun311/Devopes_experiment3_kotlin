@@ -2,7 +2,7 @@ package org.example
 fun addNumbers(num1:Double,num2:Double):Double{
     return num1+num2
 }
-fun Main(){
+fun main() {
     val num1=10.0
     val num2=5.0
     val result= addNumbers(num1,num2)

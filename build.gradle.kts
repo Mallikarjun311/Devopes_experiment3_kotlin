@@ -12,7 +12,7 @@ dependencies {
     testImplementation("junit:junit:4.13.2")
 }
 application{
-   mainClass.set("org.example.Mainkt")
+   mainClass.set("org.example.MainKt")
 }
 
 tasks.test {
